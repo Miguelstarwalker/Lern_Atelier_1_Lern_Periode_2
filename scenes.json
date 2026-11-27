@@ -1,0 +1,32 @@
+[
+  {
+    "id": "frozen_path_prototype",
+    "title": "Frozen Path",
+    "location": "Icy cave entrance",
+    "goal": "Reach the next room.",
+    "participants": ["vincent", "robo(e)"],
+    "dialogueScriptId": "beta_dialogue",
+    "enemyId": "robo(e)",
+    "nextSceneId": "frozen_chamber_after_robo"
+  },
+  {
+    "id": "frozen_chamber_after_robo",
+    "title": "Frozen Chamber",
+    "location": "Inside the cave",
+    "goal": "Search the chamber and find Frost before moving deeper into the cave.",
+    "participants": ["vincent", "frost(e)"],
+    "dialogueScriptId": "beta_dialogue",
+    "enemyId": "",
+    "nextSceneId": "ice_bridge_prototype"
+  },
+  {
+    "id": "ice_bridge_prototype",
+    "title": "Ice Bridge",
+    "location": "A narrow bridge above an underground lake",
+    "goal": "Cross the bridge and reach the far side of the cave.",
+    "participants": ["vincent", "frost(e)"],
+    "dialogueScriptId": "beta_dialogue",
+    "enemyId": "",
+    "nextSceneId": ""
+  }
+]
