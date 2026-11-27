@@ -17,6 +17,7 @@ public sealed class BattleWindow : Window
     private readonly Label _playerStatus;
     private readonly Label _enemyStatus;
     private readonly Label _message;
+    private readonly Button _continueButton;
     private bool _encounterOver;
 
     public BattleWindow()
@@ -25,8 +26,10 @@ public sealed class BattleWindow : Window
         Width = Dim.Fill();
         Height = Dim.Fill();
 
-        _player = new CharacterState(GameSession.Content.GetFirst(CharacterKind.PartyMember));
-        _enemy = new CharacterState(GameSession.Content.GetFirst(CharacterKind.Enemy));
+        var playerId = GameSession.Scene.Participants.First(id =>
+            GameSession.Content.GetCharacter(id).Kind == CharacterKind.PartyMember);
+        _player = new CharacterState(GameSession.Content.GetCharacter(playerId));
+        _enemy = new CharacterState(GameSession.Content.GetCharacter(GameSession.Scene.EnemyId));
 
         Add(new Label
         {
@@ -63,7 +66,9 @@ public sealed class BattleWindow : Window
         var strike = CreateActionButton("Strike", 18, BattleAction.Strike);
         var quit = new Button { Text = "Quit", X = Pos.AnchorEnd(10), Y = 18 };
         quit.Accepted += (_, _) => App!.RequestStop();
-        Add(frostSeal, strike, quit);
+        _continueButton = new Button { Text = "Continue", X = 33, Y = 18, Visible = false };
+        _continueButton.Accepted += (_, _) => App!.RequestStop();
+        Add(frostSeal, strike, _continueButton, quit);
 
         _message.Text = "Choose an action.";
         RefreshFrames();
@@ -88,13 +93,19 @@ public sealed class BattleWindow : Window
     {
         if (_encounterOver) return;
 
+        if (action == BattleAction.FrostSeal && _player.CurrentSpecialPoints < CombatResolver.FrostSealSpecialCost)
+        {
+            _message.Text = $"Not enough Special Points. Frost Seal needs {CombatResolver.FrostSealSpecialCost} SP.";
+            return;
+        }
+
         var playerTurn = CombatResolver.ResolveTurn(_player, _enemy, action);
         _message.Text = playerTurn.Description;
         AnimateDamage(_enemyFrame, isPlayer: false, () =>
         {
             if (_enemy.IsDefeated)
             {
-                Finish($"{playerTurn.Description}\n{_enemy.Definition.Name} is defeated.");
+                Finish($"{playerTurn.Description}\n{_enemy.Definition.Name} is defeated. Continue to the next scene.", won: true);
                 return;
             }
 
@@ -104,7 +115,7 @@ public sealed class BattleWindow : Window
             {
                 if (_player.IsDefeated)
                 {
-                    Finish("You were defeated.");
+                    Finish("You were defeated.", won: false);
                     return;
                 }
 
@@ -133,9 +144,11 @@ public sealed class BattleWindow : Window
         });
     }
 
-    private void Finish(string text)
+    private void Finish(string text, bool won)
     {
         _encounterOver = true;
+        GameSession.BattleWon = won;
+        _continueButton.Visible = won;
         _message.Text = text;
         RefreshFrames();
     }
@@ -158,5 +171,6 @@ public sealed class BattleWindow : Window
     private static string StatusText(CharacterState character) =>
         $"{character.Definition.Name} the {character.Definition.Species}\n" +
         $"HP {character.CurrentHealth}/{character.Definition.MaxHealth}\n" +
+        $"SP {character.CurrentSpecialPoints}/{character.Definition.MaxSpecialPoints}\n" +
         $"{character.Definition.Role} focus";
 }
