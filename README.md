@@ -105,7 +105,11 @@ Heute habe ich den Code im Battle Simulator etwas aufgeräumt. Die Buttons für 
 Heute habe ich gelernt, wie mehrere Szenen im RPG miteinander verbunden werden können. Nach dem Kampf gegen Robo erscheint jetzt ein Continue-Button und das Game lädt die nächste Szene aus nextSceneId. Ich habe auch eine zweite Szene erstellt, damit der Ablauf getestet werden kann. Dadurch wirkt das Game mehr wie ein zusammenhängendes RPG und nicht nur wie ein einzelner Kampf.
 <img width="842" height="449" alt="image" src="https://github.com/user-attachments/assets/3c0b9ee8-7fbe-4f81-a272-8911bfa7cc99" />
 ## Hausaufgaben
-- [ ] Special Points System für speziellen Attacken einführen.
+- [x] Special Points System für speziellen Attacken einführen.
+
+wurde eingeführt.  <img width="263" height="168" alt="image" src="https://github.com/user-attachments/assets/9a7c0686-76e1-424e-a18d-6913f3a276be" /> <img width="274" height="160" alt="image" src="https://github.com/user-attachments/assets/c0cac61a-88ba-4649-8052-9dcf60ef34f8" />
+
+
 
 
 ## Planung 27.11.2026
