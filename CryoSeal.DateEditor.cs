@@ -40,6 +40,7 @@ internal sealed class CharacterEditor : Window
     private readonly TextField _defense;
     private readonly TextField _magic;
     private readonly TextField _magicDefense;
+    private readonly TextField _specialPoints;
     private readonly TextField _moveName;
     private readonly TextField _movePower;
     private CharacterData _current;
@@ -78,6 +79,7 @@ internal sealed class CharacterEditor : Window
         _defense = AddField("Defense", 48, 9, 8);
         _magic = AddField("Magic", 24, 12, 8);
         _magicDefense = AddField("Magic Defense", 36, 12, 8);
+        _specialPoints = AddField("Max SP", 48, 12, 8);
 
         Add(new Label { Text = "MOVES", X = 24, Y = 15 });
         _moves = new Label { X = 24, Y = 16, Width = Dim.Fill(26), Height = 3 };
@@ -122,7 +124,8 @@ internal sealed class CharacterEditor : Window
             Attack = 5,
             Defense = 3,
             Magic = 5,
-            MagicDefense = 3
+            MagicDefense = 3,
+            MaxSpecialPoints = 10
         };
         _characters.Add(_current);
         ShowCurrent();
@@ -148,6 +151,7 @@ internal sealed class CharacterEditor : Window
         _defense.Text = _current.Defense.ToString();
         _magic.Text = _current.Magic.ToString();
         _magicDefense.Text = _current.MagicDefense.ToString();
+        _specialPoints.Text = _current.MaxSpecialPoints.ToString();
         ShowMoves();
     }
 
@@ -192,7 +196,7 @@ internal sealed class CharacterEditor : Window
 
     private bool SaveCurrentInMemory()
     {
-        if (!TryReadStats(out var hp, out var attack, out var defense, out var magic, out var magicDefense))
+        if (!TryReadStats(out var hp, out var attack, out var defense, out var magic, out var magicDefense, out var maxSpecialPoints))
         {
             _status.Text = "Stats must be whole numbers; Max HP must be above zero.";
             return false;
@@ -203,19 +207,20 @@ internal sealed class CharacterEditor : Window
         {
             Id = _id.Text.ToString().Trim(), Name = _name.Text.ToString().Trim(), Species = _species.Text.ToString().Trim(),
             Kind = _current.Kind, Role = _current.Role, MaxHealth = hp, Attack = attack, Defense = defense,
-            Magic = magic, MagicDefense = magicDefense, Moves = _current.Moves
+            Magic = magic, MagicDefense = magicDefense, MaxSpecialPoints = maxSpecialPoints, Moves = _current.Moves
         };
         _characters[index] = _current;
         return true;
     }
 
-    private bool TryReadStats(out int hp, out int attack, out int defense, out int magic, out int magicDefense)
+    private bool TryReadStats(out int hp, out int attack, out int defense, out int magic, out int magicDefense, out int maxSpecialPoints)
     {
-        hp = attack = defense = magic = magicDefense = 0;
+        hp = attack = defense = magic = magicDefense = maxSpecialPoints = 0;
         return int.TryParse(_maxHealth.Text.ToString(), out hp) && hp > 0 &&
                int.TryParse(_attack.Text.ToString(), out attack) && attack >= 0 &&
                int.TryParse(_defense.Text.ToString(), out defense) && defense >= 0 &&
                int.TryParse(_magic.Text.ToString(), out magic) && magic >= 0 &&
-               int.TryParse(_magicDefense.Text.ToString(), out magicDefense) && magicDefense >= 0;
+               int.TryParse(_magicDefense.Text.ToString(), out magicDefense) && magicDefense >= 0 &&
+               int.TryParse(_specialPoints.Text.ToString(), out maxSpecialPoints) && maxSpecialPoints >= 0;
     }
 }
