@@ -109,15 +109,16 @@ Heute habe ich gelernt, wie mehrere Szenen im RPG miteinander verbunden werden k
 
 wurde eingeführt.  <img width="263" height="168" alt="image" src="https://github.com/user-attachments/assets/9a7c0686-76e1-424e-a18d-6913f3a276be" /> <img width="274" height="160" alt="image" src="https://github.com/user-attachments/assets/c0cac61a-88ba-4649-8052-9dcf60ef34f8" />
 
-
-
-
 ## Planung 27.11.2026
 - [x] Die zweite Szene weiter planen: Ort, Ziel, beteiligte Charaktere und mögliche nächste Szene festlegen.
 - [x] Eine dritte Szene in scenes.json erstellen und mit nextSceneId an die zweite Szene verbinden.
 ## Reflexion
-Heute habe ich die zweite Szene weiter geplant und eine dritte Szene erstellt. Die zweite Szene heisst jetzt Frozen Chamber: Vincent und Frost suchen dort nach dem Kampf weiter in der Höhle. Danach führt nextSceneId zur dritten Szene Ice Bridge. Zusätzlich gibt es für Szenen ohne Gegner einen Continue-Button, damit die Szenen auch ohne Kampf nacheinander abgespielt werden können. Das Game baut ohne Fehler.
-##Hausaufgabe
+Heute habe ich die zweite Szene weiter geplant und eine dritte Szene erstellt. Die zweite Szene heisst jetzt Frozen Chamber: Vincent und Frost suchen dort nach dem Kampf weiter in der Höhle. Danach führt nextSceneId zur dritten Szene Ice Bridge. Zusätzlich gibt es für Szenen ohne Gegner einen Continue-Button, damit die Szenen auch ohne Kampf nacheinander abgespielt werden können. Das Game baut ohne Fehler. https://github.com/Miguelstarwalker/Lern_Atelier_1_Lern_Periode_2/blob/d9cc5cc43c9b49ee283f5e10f0fd1dbbf1540680/characters.json
+## Hausaufgabe
 - [ ] Für eine Szene erste Beta-Dialogzeilen in dialogue.json schreiben und die Charaktere als Sprecher festlegen.
 - [ ] Die Dialogzeilen im Szenenfenster anzeigen und mit einem Button oder einer Taste zur nächsten Zeile wechseln.
 
+## Planung 04.12.2026
+- [ ] Elementtypen für Charaktere und Moves planen, zum Beispiel Eis, Feuer, Wasser und Neutral.
+- [ ] Ein Element-Feld im DataEditor und in characters.json hinzufügen, damit Charaktere und Moves einen Typ erhalten.
+- [ ] Eine einfache Stärken-und-Schwächen-Regel programmieren, zum Beispiel Eis ist stark gegen Feuer und schwach gegen Wasser.
