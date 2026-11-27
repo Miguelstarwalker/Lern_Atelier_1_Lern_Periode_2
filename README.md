@@ -113,8 +113,11 @@ wurde eingeführt.  <img width="263" height="168" alt="image" src="https://githu
 
 
 ## Planung 27.11.2026
-- [ ] Die zweite Szene weiter planen: Ort, Ziel, beteiligte Charaktere und mögliche nächste Szene festlegen.
-- [ ] Eine dritte Szene in scenes.json erstellen und mit nextSceneId an die zweite Szene verbinden.
+- [x] Die zweite Szene weiter planen: Ort, Ziel, beteiligte Charaktere und mögliche nächste Szene festlegen.
+- [x] Eine dritte Szene in scenes.json erstellen und mit nextSceneId an die zweite Szene verbinden.
+## Reflexion
+Heute habe ich die zweite Szene weiter geplant und eine dritte Szene erstellt. Die zweite Szene heisst jetzt Frozen Chamber: Vincent und Frost suchen dort nach dem Kampf weiter in der Höhle. Danach führt nextSceneId zur dritten Szene Ice Bridge. Zusätzlich gibt es für Szenen ohne Gegner einen Continue-Button, damit die Szenen auch ohne Kampf nacheinander abgespielt werden können. Das Game baut ohne Fehler.
+##Hausaufgabe
 - [ ] Für eine Szene erste Beta-Dialogzeilen in dialogue.json schreiben und die Charaktere als Sprecher festlegen.
 - [ ] Die Dialogzeilen im Szenenfenster anzeigen und mit einem Button oder einer Taste zur nächsten Zeile wechseln.
 
