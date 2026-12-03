@@ -115,9 +115,9 @@ wurde eingeführt.  <img width="263" height="168" alt="image" src="https://githu
 ## Reflexion
 Heute habe ich die zweite Szene weiter geplant und eine dritte Szene erstellt. Die zweite Szene heisst jetzt Frozen Chamber: Vincent und Frost suchen dort nach dem Kampf weiter in der Höhle. Danach führt nextSceneId zur dritten Szene Ice Bridge. Zusätzlich gibt es für Szenen ohne Gegner einen Continue-Button, damit die Szenen auch ohne Kampf nacheinander abgespielt werden können. Das Game baut ohne Fehler. https://github.com/Miguelstarwalker/Lern_Atelier_1_Lern_Periode_2/blob/d9cc5cc43c9b49ee283f5e10f0fd1dbbf1540680/characters.json
 ## Hausaufgabe
-- [ ] Für eine Szene erste Beta-Dialogzeilen in dialogue.json schreiben und die Charaktere als Sprecher festlegen.
-- [ ] Die Dialogzeilen im Szenenfenster anzeigen und mit einem Button oder einer Taste zur nächsten Zeile wechseln.
-
+- [x] Für eine Szene erste Beta-Dialogzeilen in dialogue.json schreiben und die Charaktere als Sprecher festlegen.
+- [x] Die Dialogzeilen im Szenenfenster anzeigen und mit einem Button oder einer Taste zur nächsten Zeile wechseln.
+Heute habe ich erste Beta-Dialoge für die Szene Frozen Path erstellt. Vincent und Robo haben jetzt eigene Sprecherzeilen in dialogue.json. Im Szenenfenster wird jeweils der Sprecher und sein Text angezeigt. Mit dem Button Next line kann ich durch die Dialogzeilen gehen. Nach dem letzten Text erscheint der Button für den Kampf. Dadurch fühlt sich die Szene mehr wie ein RPG an und nicht nur wie eine Abfolge von Fenstern.
 ## Planung 04.12.2026
 - [ ] Elementtypen für Charaktere und Moves planen, zum Beispiel Eis, Feuer, Wasser und Neutral.
 - [ ] Ein Element-Feld im DataEditor und in characters.json hinzufügen, damit Charaktere und Moves einen Typ erhalten.
