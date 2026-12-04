@@ -119,6 +119,14 @@ Heute habe ich die zweite Szene weiter geplant und eine dritte Szene erstellt. D
 - [x] Die Dialogzeilen im Szenenfenster anzeigen und mit einem Button oder einer Taste zur nächsten Zeile wechseln.
 Heute habe ich erste Beta-Dialoge für die Szene Frozen Path erstellt. Vincent und Robo haben jetzt eigene Sprecherzeilen in dialogue.json. Im Szenenfenster wird jeweils der Sprecher und sein Text angezeigt. Mit dem Button Next line kann ich durch die Dialogzeilen gehen. Nach dem letzten Text erscheint der Button für den Kampf. Dadurch fühlt sich die Szene mehr wie ein RPG an und nicht nur wie eine Abfolge von Fenstern.
 ## Planung 04.12.2026
-- [ ] Elementtypen für Charaktere und Moves planen, zum Beispiel Eis, Feuer, Wasser und Neutral.
-- [ ] Ein Element-Feld im DataEditor und in characters.json hinzufügen, damit Charaktere und Moves einen Typ erhalten.
+- [x] Elementtypen für Charaktere und Moves planen, zum Beispiel Eis, Feuer, Wasser und Neutral.
+- [x] Ein Element-Feld im DataEditor und in characters.json hinzufügen, damit Charaktere und Moves einen Typ erhalten.
+## Reflexion 04.12.2026
+Heute habe ich das Element-System für Charaktere und Moves geplant und umgesetzt. Im DataEditor können Charaktere und Moves jetzt einen Elementtyp erhalten, zum Beispiel Eis, Feuer, Wasser oder Neutral. Diese Daten werden in characters.json gespeichert und vom Game gelesen. Zusätzlich habe ich eine einfache Stärken-und-Schwächen-Regel erstellt: Eis ist stark gegen Feuer, aber schwach gegen Wasser. Dadurch können Moves je nach Gegner mehr oder weniger Schaden machen.
+##Hausaufgabe
 - [ ] Eine einfache Stärken-und-Schwächen-Regel programmieren, zum Beispiel Eis ist stark gegen Feuer und schwach gegen Wasser.
+## Planung 11.12.2026
+- [ ] -
+- [ ] -
+- [ ] -
+- [ ] -
