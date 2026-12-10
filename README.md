@@ -124,9 +124,10 @@ Heute habe ich erste Beta-Dialoge für die Szene Frozen Path erstellt. Vincent u
 ## Reflexion 04.12.2026
 Heute habe ich das Element-System für Charaktere und Moves geplant und umgesetzt. Im DataEditor können Charaktere und Moves jetzt einen Elementtyp erhalten, zum Beispiel Eis, Feuer, Wasser oder Neutral. Diese Daten werden in characters.json gespeichert und vom Game gelesen. Zusätzlich habe ich eine einfache Stärken-und-Schwächen-Regel erstellt: Eis ist stark gegen Feuer, aber schwach gegen Wasser. Dadurch können Moves je nach Gegner mehr oder weniger Schaden machen.
 ##Hausaufgabe
-- [ ] Eine einfache Stärken-und-Schwächen-Regel programmieren, zum Beispiel Eis ist stark gegen Feuer und schwach gegen Wasser.
+- [x] Eine einfache Stärken-und-Schwächen-Regel programmieren, zum Beispiel Eis ist stark gegen Feuer und schwach gegen Wasser.
+
+Heute habe ich ein Element-System für das RPG umgesetzt. Charaktere und Moves können jetzt Eis, Wasser, Wind, Feuer oder Elektro als Element erhalten. Die Elemente werden im DataEditor eingegeben und in characters.json gespeichert. Im Kampf gibt es nun Stärken und Schwächen: Eis ist zum Beispiel stark gegen Feuer und schwach gegen Wasser. Dadurch macht ein Angriff je nach Gegner mehr oder weniger Schaden. Das System macht die Kämpfe strategischer und bietet später Platz für weitere Moves und Gegner.
+<img width="852" height="421" alt="image" src="https://github.com/user-attachments/assets/f33f22ec-6009-4cdc-97c4-37358895063c" />
+
 ## Planung 11.12.2026
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
+- [ ] Projekt eigentlich abgeschlossen. :(
