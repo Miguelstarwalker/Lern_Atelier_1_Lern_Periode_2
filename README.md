@@ -130,4 +130,5 @@ Heute habe ich ein Element-System für das RPG umgesetzt. Charaktere und Moves k
 <img width="852" height="421" alt="image" src="https://github.com/user-attachments/assets/f33f22ec-6009-4cdc-97c4-37358895063c" />
 
 ## Planung 11.12.2026
-- [ ] Projekt eigentlich abgeschlossen. :(
+- [ ] SP Costs für Attacken einführen beim Editor
+- [ ] Programmieren, dass SP benützt wird für Attacken
