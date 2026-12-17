@@ -21,6 +21,7 @@ Was haben Sie für klare und messbare Ziele in dieser Lernperiode?
 
 -
 # fertiges projekt
+https://github.com/Miguelstarwalker/Lern_Atelier_1_Lern_Periode_2/blob/70c7479840b0dc400dd76c1926b554ac02f694fc/CryoSeal.zip
 Für mein Projekt CryoSeal habe ich den Anfang eines textbasierten RPGs mit C# und Terminal.Gui entwickelt. Die Lösung ist in mehrere Projekte aufgeteilt: CryoSeal.Core enthält grundlegende Charakter- und Kampfregeln, CryoSeal.Data liest und prüft die JSON-Daten, CryoSeal.DataEditor dient zum Bearbeiten der Charaktere und Moves, und CryoSeal.Game zeigt Szenen und Kämpfe an.
 
 Im Game gibt es drei miteinander verbundene Szenen, einen Beta-Dialog mit Vincent und Robo sowie einen Battle Simulator. Charaktere und Moves haben Elemente wie Eis, Wasser, Wind, Feuer, Elektro oder Neutral. Element-Stärken und -Schwächen beeinflussen den Schaden. Außerdem gibt es Special Points: Moves können Kosten haben, und Frost Seal verbraucht SP. Mit Tests habe ich wichtige Kampfregeln überprüft.
