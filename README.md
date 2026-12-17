@@ -20,6 +20,12 @@ Was für Projekte/neue Technologien möchten Sie gerne in dieser Lernperiode ler
 Was haben Sie für klare und messbare Ziele in dieser Lernperiode?
 
 -
+# fertiges projekt
+Für mein Projekt CryoSeal habe ich den Anfang eines textbasierten RPGs mit C# und Terminal.Gui entwickelt. Die Lösung ist in mehrere Projekte aufgeteilt: CryoSeal.Core enthält grundlegende Charakter- und Kampfregeln, CryoSeal.Data liest und prüft die JSON-Daten, CryoSeal.DataEditor dient zum Bearbeiten der Charaktere und Moves, und CryoSeal.Game zeigt Szenen und Kämpfe an.
+
+Im Game gibt es drei miteinander verbundene Szenen, einen Beta-Dialog mit Vincent und Robo sowie einen Battle Simulator. Charaktere und Moves haben Elemente wie Eis, Wasser, Wind, Feuer, Elektro oder Neutral. Element-Stärken und -Schwächen beeinflussen den Schaden. Außerdem gibt es Special Points: Moves können Kosten haben, und Frost Seal verbraucht SP. Mit Tests habe ich wichtige Kampfregeln überprüft.
+
+Während des Projekts habe ich gelernt, Daten, Regeln und Benutzeroberfläche voneinander zu trennen. Änderungen an Charakterdaten kann ich im Editor vornehmen und in einer gemeinsamen JSON-Datei speichern, die das Game beim Start lädt. Terminal.Gui war anfangs ungewohnt, aber durch die Fenster, Buttons, Farben und Dialoge habe ich besser verstanden, wie eine Terminal-Oberfläche aufgebaut wird. CryoSeal ist noch ein Prototyp: Die Grundstruktur funktioniert, und ich kann später weitere Szenen und Spielsysteme ergänzen.
 
 ## Planung 16.10.2026
 - [x] Modul 431 Aufgabe 19 Audio aufnehmen & Modul 431 Aufgabe 21 Termin erstellen und senden an Adrian und Diego
@@ -134,9 +140,9 @@ Heute habe ich ein Element-System für das RPG umgesetzt. Charaktere und Moves k
 - [x] Programmieren, dass SP benützt wird für Attacken
 
 Hausaufgabe
-- [ ] Abschluss Projekt
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
-- [ ] -
+- [x] Abschluss Projekt
+- [x] Projektstruktur ordnen: Code, Daten, Tests und Dokumentation in passende Ordner legen.
+- [x] Kampfregeln absichern: Tests für SP-Kosten, Element-Stärken und -Schwächen sowie HP-Grenzen hinzufügen und ausführen.
+- [x] Daten prüfen: JSON-Dateien und Verweise zwischen Szenen, Charakteren und Dialogen kontrollieren.
+- [x] Anleitung aktualisieren: README mit Startanleitung, DataEditor und Spielumfang ergänzen.
+- [x] Projekt verpacken: Ei
